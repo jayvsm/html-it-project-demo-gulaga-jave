@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Project Demo - Video Practice</title>
+</head>
+<body>
+
+    <h1>Project Demonstration: Web Scrapper 1.0</h1>
+    <hr>
+
+    <video width="800" height="450" controls poster="https://via.placeholder.com/800x450.png?text=Click+to+Wacth+Demo" muted>
+
+        <source src="./assets/videos/HTML_ CSS_ JavaScript Explained.mp4" type="video/mp4">
+        <source src="./assets/videos/HTML_ CSS_ JavaScript Explained.mp4" type="video/webm">
+        <source src="./assets/videos/HTML_ CSS_ JavaScript Explained.mp4" type="video/ogg">
+
+        <track lable="English" kind="subtitles" srclang="en" src="subttitles_en.vtt" default>
+        <track lable="English" kind="subtitles" srclang="en" src="subttitles_es.vtt">
+
+        Your browser does not support the HTML5 video tag. Please upgrade your browser.
+    </video>
+
+    <br>
+
+    <h3>Video Controls Practice</h3>
+    <ul>
+        <li><strong>Autoplay:</strong> Add <code>autoplay</code> to the tag to start immediately(usually requires <code>muted</code>).</li>
+        <li><strong>Loop:</strong> Add <code>loop</code> to make the video restart automatically.</li>
+        <li><strong>Preload:</strong> Use <code>prelaod="none</code> (save data), <code>"metadata"</code> (only load duration/ size), or <code>"auto"</code> (load evrythiong).</li>
+    </ul>
+
+    <hr>
+
+    <h3>Bonus: Background Video Mode</h3>
+    <p>This version is often used for hero headers. It plays automatically, loops foever, and has no controls.</p>
+
+    <video width="300" autoplay loop muted style="border: 2px solid black;">
+        <source src="./assets/videos/The DOM in 4 minutes.mp4" type="video/mp4">
+    </video>
+    
+</body>
+</html>
